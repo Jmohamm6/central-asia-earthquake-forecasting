@@ -1,4 +1,4 @@
-# Central Asia Earthquake Forecasting
+# Forcasing Magnitude and in Depth of Earthquakes using evidence from three Central Asian Countries with the most Earthquake 
 
 Time-series forecasting study of earthquake frequency, magnitude, and depth in Central Asia using a U.S. Geological Survey-derived earthquake dataset. The analysis focuses on the three countries with the highest recorded event frequency in the sample: Uzbekistan, Kyrgyzstan, and Tajikistan.
 
@@ -10,7 +10,7 @@ Can historical seismic activity be used to compare forecasting models for monthl
 
 ## Why This Matters
 
-Earthquake risk affects infrastructure resilience, urban development, insurance exposure, sovereign and project finance risk, logistics planning, and long-horizon portfolio allocation. The project does not claim deterministic earthquake prediction. Instead, it demonstrates how noisy geophysical event data can be transformed into country-level monthly indicators and evaluated with transparent forecasting methods.
+Earthquake risk affects infrastructure resilience, urban development, insurance exposure, sovereign and project finance risk, logistics planning, and long-horizon portfolio allocation. The project does not claim deterministic earthquake prediction. Instead, it demonstrates how noisy geophysical event data can be transformed into country-level monthly indicators and evaluated with transparent forecasting methods. The study employs a comparative appraoch to test and compare preformace of various models in predicting seismeic activities. 
 
 ## Repository Structure
 
@@ -33,10 +33,10 @@ Earthquake risk affects infrastructure resilience, urban development, insurance 
 
 ## Methods
 
-The notebook follows a scientific workflow:
+The notebook follows the following workflow:
 
-- Clean and validate earthquake event records.
-- Aggregate event data into monthly country-level targets.
+- Clean and validate earthquake event records (e.g., data cleaning and outlier detection)
+- Aggregate event data into monthly country-level targets (e.g., seasonality and null hypotheses) 
 - Select the top three countries by earthquake frequency.
 - Explore spatial distribution, magnitude, depth, and outlier behavior.
 - Test stationarity and split data chronologically for evaluation.
